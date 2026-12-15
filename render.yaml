@@ -22,7 +22,7 @@ services:
       - key: REFRESH_COOKIE_SECURE
         value: "true"
       - key: CORS_ALLOWED_ORIGINS
-        value: https://art-bazaar.onrender.com
+        value: https://art-bazaar-7dli.onrender.com
       - key: UPLOAD_DIR
         value: /app/uploads
       - key: JAVA_TOOL_OPTIONS
@@ -39,13 +39,13 @@ services:
     routes:
       - type: rewrite
         source: /api/*
-        destination: https://art-bazaar-api.onrender.com/api/*
+        destination: https://art-bazaar-api-7dli.onrender.com/api/*
       - type: rewrite
         source: /uploads/*
-        destination: https://art-bazaar-api.onrender.com/uploads/*
+        destination: https://art-bazaar-api-7dli.onrender.com/uploads/*
       - type: rewrite
         source: /images/*
-        destination: https://art-bazaar-api.onrender.com/images/*
+        destination: https://art-bazaar-api-7dli.onrender.com/images/*
       - type: rewrite
         source: /*
         destination: /index.html
